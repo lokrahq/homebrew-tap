@@ -1,28 +1,28 @@
 class Lokra < Formula
   desc "Lock rows for AI agents: a policy gate between AI agents and Postgres"
   homepage "https://lokra.dev"
-  version "0.8.4"
+  version "0.8.5"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lokrahq/lokra/releases/download/v0.8.4/lokra-0.8.4-macos-arm64.tar.gz"
-      sha256 "82628b6ad8ee61ba6ed9fe7e8b701bad94675d604becaafed3e3225c325a7478"
+      url "https://github.com/lokrahq/lokra/releases/download/v0.8.5/lokra-0.8.5-macos-arm64.tar.gz"
+      sha256 "bbb6d2e6f9087563065da3647a80f4a205b82f344dfa712b98eb31e733cfd872"
     end
     on_intel do
-      url "https://github.com/lokrahq/lokra/releases/download/v0.8.4/lokra-0.8.4-macos-x86_64.tar.gz"
-      sha256 "d7385a7f1fe764b0d8dab1495a3b52d62455c59c306661f4c6084187621da345"
+      url "https://github.com/lokrahq/lokra/releases/download/v0.8.5/lokra-0.8.5-macos-x86_64.tar.gz"
+      sha256 "2574507e0a7ea75786425ff4099d19884ccb41c09d14916202dfc22a517a6b8d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lokrahq/lokra/releases/download/v0.8.4/lokra-0.8.4-linux-arm64.tar.gz"
-      sha256 "0cdf27ec170f81a879b36db4bdddcf42c6ec8fcc2f9d446db10b4a2fc1cea20a"
+      url "https://github.com/lokrahq/lokra/releases/download/v0.8.5/lokra-0.8.5-linux-arm64.tar.gz"
+      sha256 "1766865ccfe325c1447336f75e032f900239a91fb40aff615b7609e68a22403e"
     end
     on_intel do
-      url "https://github.com/lokrahq/lokra/releases/download/v0.8.4/lokra-0.8.4-linux-x86_64.tar.gz"
-      sha256 "27c71339eef4872209d3b9b07ecda61bbc2ca0b151b53722ed41d0415aca5881"
+      url "https://github.com/lokrahq/lokra/releases/download/v0.8.5/lokra-0.8.5-linux-x86_64.tar.gz"
+      sha256 "e1c2f06e20f10c3f7a3dda1de44c1b158d9dc9ad85dc504e897a9ef88b1c051f"
     end
   end
 
